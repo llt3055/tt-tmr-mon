@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0
-"""Sample-level reference model of Space Brain, pure Python.
+"""Sample-level reference model of tt-tmr-mon, pure Python.
 
 Normal operation follows sim/gen_vectors.py golden_model. The self-test branch
 (uio_in[7:5] = 100) describes the mode added in V1.1.
@@ -7,7 +7,7 @@ Normal operation follows sim/gen_vectors.py golden_model. The self-test branch
 
 
 class RefModel:
-    """Sample-level reference for Space Brain V1.1: call sample() once per valid sample."""
+    """Sample-level reference for tt-tmr-mon V1.1: call sample() once per valid sample."""
 
     def __init__(self):
         self.prev = 0                 # voted previous sample

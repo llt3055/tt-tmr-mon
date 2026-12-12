@@ -1,17 +1,17 @@
 project:
-  title: "Space Brain"
-  author: "Space Brain contributors"
+  title: "tt-tmr-mon"
+  author: "Tianyi Cao"
   discord: ""
   description: "Triple-redundant event-driven vibration and fault detector"
   language: "Verilog"
   clock_hz: 50000000
   tiles: "1x1"
-  top_module: "tt_um_space_brain"
+  top_module: "tt_um_tmr_mon"
   source_files:
     - "async_sensor_capture.v"
     - "event_lif_core.v"
     - "tmr_voter.v"
-    - "tt_um_space_brain.v"
+    - "tt_um_tmr_mon.v"
 
 pinout:
   ui[0]: "sensor_amplitude[0]"

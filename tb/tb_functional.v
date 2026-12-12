@@ -23,7 +23,7 @@ module tb_functional;
     integer sample_idx;
     integer csv_file;
 
-    tt_um_space_brain dut (
+    tt_um_tmr_mon dut (
         .ui_in(ui_in),
         .uo_out(uo_out),
         .uio_in(uio_in),

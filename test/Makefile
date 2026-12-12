@@ -6,7 +6,7 @@ SIM ?= icarus
 FST ?= -fst # Use more efficient FST format
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(CURDIR)/../src
-PROJECT_SOURCES = async_sensor_capture.v event_lif_core.v tmr_voter.v tt_um_space_brain.v
+PROJECT_SOURCES = async_sensor_capture.v event_lif_core.v tmr_voter.v tt_um_tmr_mon.v
 
 ifneq ($(GATES),yes)
 

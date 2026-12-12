@@ -211,7 +211,7 @@ def main():
         golden = read_trace(SIM / "vectors_expected.csv", GOLDEN_COLUMNS)
         if len(golden) != 2_000 or any(row["alarm"] not in (0, 1) for row in golden):
             raise ValueError("Expected 2,000 golden samples with binary alarm values")
-        with TemporaryDirectory(prefix="space-brain-seu-") as temp_dir:
+        with TemporaryDirectory(prefix="tmr-mon-seu-") as temp_dir:
             functional = Path(temp_dir) / "functional.vvp"
             compile_testbench("tb_functional", functional)
             run_command("vvp", str(functional))

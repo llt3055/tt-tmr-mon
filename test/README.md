@@ -1,4 +1,4 @@
-# Space Brain Tiny Tapeout tests
+# tt-tmr-mon Tiny Tapeout tests
 
 `test.py` replays all 2,000 golden samples from `sim/` and checks the public output and bidirectional pins for each valid sample. `test_v11.py` adds pin-level tests that compare the design with the pure-Python reference model in `ref_model.py`:
 
@@ -27,7 +27,7 @@ python -m cocotb_tools.check_results test/results.xml
 After hardening, copy the powered SKY130 netlist into `test/gate_level_netlist.v` and set `PDK_ROOT` to the directory containing `sky130A`.
 
 ```sh
-cp runs/wokwi/final/pnl/tt_um_space_brain.pnl.v test/gate_level_netlist.v
+cp runs/wokwi/final/pnl/tt_um_tmr_mon.pnl.v test/gate_level_netlist.v
 make -C test GATES=yes
 python -m cocotb_tools.check_results test/results.xml
 ```

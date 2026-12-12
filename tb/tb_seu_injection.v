@@ -30,7 +30,7 @@ module tb_seu_injection;
     integer tmr_missed_fault_samples = 0;
     integer tmr_mismatch_events = 0;
 
-    tt_um_space_brain dut (
+    tt_um_tmr_mon dut (
         .ui_in(ui_in), .uo_out(uo_out), .uio_in(uio_in), .uio_out(uio_out),
         .uio_oe(uio_oe), .ena(1'b1), .clk(clk), .rst_n(rst_n)
     );

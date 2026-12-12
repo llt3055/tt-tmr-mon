@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 
-TOP = "tt_um_space_brain"
+TOP = "tt_um_tmr_mon"
 REPLICAS = ("u_core_a", "u_core_b", "u_core_c")
 CAPTURES = ("u_capture_a", "u_capture_b", "u_capture_c")
 CAPTURE_FFS = 12    # two synchronizer flops, the edge detector, the pulse and eight data bits
