@@ -1,5 +1,7 @@
 # tt-tmr-mon
 
+Designed by **Eddie Tsao** (Tianyi Cao).
+
 Triple-modular-redundant (TMR) digital fault monitor targeting SKY130 on a Tiny Tapeout 1x1 tile. It detects vibration bursts in an unsigned 8-bit sensor stream using a delta encoder and a saturating leaky integrate-and-fire (LIF) accumulator, protected by three state-scrubbed processing replicas with dedicated capture paths.
 
 A pin-driven self-test mode loads selected replicas directly from the I/O pins so fault masking, mismatch flagging, and state repair can be demonstrated on the bench.
